@@ -21,4 +21,4 @@ Monte-Carlo (estimation de π et de l'intégrale de exp(-x²) sur [0,1]).
 
 ## Utilisation
 pip install -r requirements.txt
-python src/tipe_monte_carlo.py
+python TIPE.py
